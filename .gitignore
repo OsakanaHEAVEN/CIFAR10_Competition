@@ -1,0 +1,8 @@
+.data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.ipynb_checkpoints/
+__pycache__/
+.env
